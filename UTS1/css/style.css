@@ -1,0 +1,215 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f8ff;
+  color: #333;
+}
+
+.content-wrapper {
+  flex: 1 0 auto; /* fleksibel untuk mendorong footer ke bawah */
+}
+
+/* Nav */
+.nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 0;
+  background-color: #66ccff;
+  margin: 0;
+}
+
+.nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav ul li a:hover {
+  color: #ffdd57;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.profile-img {
+  width: 150px;
+  border-radius: 50%;
+}
+
+/* Sections */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Portfolio */
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.project-card {
+  flex: 1 1 calc(33.333% - 20px);
+  background: #fff;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #66ccff;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background-color: #3399ff;
+}
+/* Tombol ubah warna */
+.color-buttons {
+  margin: 20px 0;
+}
+
+.color-buttons button {
+  padding: 8px 15px;
+  margin: 0 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  background-color: #66ccff;
+  color: white;
+  transition: 0.3s;
+}
+
+.color-buttons button:hover {
+  background-color: #3399ff;
+}
+
+/* Jam */
+.clock {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 15px;
+  color: #333;
+}
+
+/* Footer */
+.footer {
+  flex-shrink: 0;
+  text-align: center;
+  padding: 20px;
+  background-color: #66ccff;
+  color: white;
+}
+/* About Section */
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #333;
+}
+
+.about-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.profile-img-about {
+  width: 200px;
+  border-radius: 10px;
+  border: 2px solid #66ccff;
+}
+
+.about-list {
+  list-style: none;
+  padding: 0;
+  max-width: 500px;
+}
+
+.about-list li {
+  padding: 8px 0;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.about-list li strong {
+  color: #66ccff;
+}
+/* Hover pada gambar profil */
+.profile-img-about {
+  width: 200px;
+  border-radius: 10px;
+  border: 2px solid #66ccff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.profile-img-about:hover {
+  transform: scale(1.05); /* membesar sedikit */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Hover pada list biodata */
+.about-list li {
+  padding: 8px 0;
+  font-size: 18px;
+  line-height: 1.5;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 5px;
+}
+
+.about-list li:hover {
+  background-color: #e6f7ff; /* background ringan biru */
+  color: #0059b3; /* teks sedikit gelap biru */
+  padding-left: 12px; /* efek sliding */
+}
+/* Project card images */
+.project-card img {
+  width: 100%;       /* otomatis menyesuaikan lebar container */
+  max-width: 300px;  /* maksimal 300px supaya tidak terlalu besar */
+  height: auto;      /* menjaga proporsi asli gambar */
+  border-radius: 8px; /* biar lebih rapi */
+  display: block;
+  margin: 0 auto;    /* center gambar */
+}
